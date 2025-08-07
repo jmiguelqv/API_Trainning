@@ -1,0 +1,9 @@
+C:\Users\Admin\source\repos\WEB.API.Training\API\bin\Debug\API.dll
+C:\Users\Admin\source\repos\WEB.API.Training\API\bin\Debug\API.pdb
+C:\Users\Admin\source\repos\WEB.API.Training\API\bin\Debug\Hyland.Types.dll
+C:\Users\Admin\source\repos\WEB.API.Training\API\bin\Debug\Hyland.Unity.dll
+C:\Users\Admin\source\repos\WEB.API.Training\API\obj\Debug\API.csproj.AssemblyReference.cache
+C:\Users\Admin\source\repos\WEB.API.Training\API\obj\Debug\API.csproj.CoreCompileInputs.cache
+C:\Users\Admin\source\repos\WEB.API.Training\API\obj\Debug\API.csproj.Up2Date
+C:\Users\Admin\source\repos\WEB.API.Training\API\obj\Debug\API.dll
+C:\Users\Admin\source\repos\WEB.API.Training\API\obj\Debug\API.pdb

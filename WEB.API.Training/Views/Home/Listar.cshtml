@@ -1,0 +1,24 @@
+﻿@model List<string>
+
+@{
+    ViewBag.Title = "Lista de Tipos de Documento";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container">
+    <h2>Tipos de Documento</h2>
+
+    @if (Model != null && Model.Any())
+    {
+        <ul>
+            @foreach (var docType in Model)
+            {
+                <li>@docType</li>
+            }
+        </ul>
+    }
+    else
+    {
+        <p>No se encontraron tipos de documento.</p>
+    }
+</div>

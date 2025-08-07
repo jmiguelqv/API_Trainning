@@ -1,0 +1,42 @@
+﻿
+
+@model string
+
+@{
+    ViewBag.Title = "Actualizar Keywords";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container">
+    <h2>Actualizar Keyword</h2>
+
+    @using (Html.BeginForm("ActualizarKeywords", "Home", FormMethod.Post))
+    {
+        <div>
+            <label for="id">ID del documento</label>
+            <input type="number" name="id" required placeholder="Ej: 2661" />
+        </div>
+
+        <div>
+            <label for="anterior">Cantidad Anterior</label>
+            <input type="number" name="anterior" required placeholder="Ej: 1" />
+        </div>
+
+        <div>
+            <label for="cantidad">Cantidad</label>
+            <input type="number" name="cantidad" required placeholder="Ej: 5" />
+        </div>
+
+
+
+        <button type="submit">Actualizar</button>
+    }
+
+    @if (Model != null)
+    {
+        <hr />
+        <div class="@(Model.Contains("No se logra") ? "error" : "success")">
+            <p>@Model</p>
+        </div>
+    }
+</div>

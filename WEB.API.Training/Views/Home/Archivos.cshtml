@@ -1,0 +1,43 @@
+﻿
+@{
+    ViewBag.Title = "Archivos";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+
+<h2>Subir Archivo</h2>
+
+@using (Html.BeginForm("UploadImage", "Home", FormMethod.Post, new { enctype = "multipart/form-data" }))
+{
+    <div>
+        <label>Vendor ID:</label>
+        @Html.TextBox("vendorID", "", new { type = "number" , @class = "input-estandar" })
+    </div>
+    <div>
+        <label>PO Number:</label>
+        @Html.TextBox("PONumber", "", new { type = "number", @class = "input-estandar" })
+    </div>
+    <div>
+        <label>PO Line Number:</label>
+        @Html.TextBox("PoLineNumber", "", new { type = "number", @class = "input-estandar" })
+    </div>
+    <div>
+        <label>Item Number:</label>
+        @Html.TextBox("itemNumber", "",new {  @class = "input-estandar" })
+    </div>
+    <div>
+        <label>Descripción:</label>
+        @Html.TextBox("descripcion", "", new { @class = "input-estandar" })
+    </div>
+    <div>
+        <label>Archivo:</label>
+        <input type="file" name="file" />
+    </div>
+    <br />
+    <button type="submit">Subir</button>
+}
+
+@if (ViewBag.UploadMessage != null)
+{
+    <p style="color: green">@ViewBag.UploadMessage</p>
+}

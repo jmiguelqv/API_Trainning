@@ -1,0 +1,22 @@
+﻿
+@{
+    ViewBag.Title = "ExportarDocumentos";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h2>ExportarDocumentos</h2>
+
+@using (Html.BeginForm("ExportarDocumento", "Home", FormMethod.Post))
+{
+
+    <button type="submit">Exportar</button>
+}
+
+@if (ViewBag.ExportMessage != null)
+{
+    <p style="color: green">@ViewBag.ExportMessage</p>
+}
+else if (ViewBag.ExportMessageError != null)
+{
+    <p style="color: red">@ViewBag.ExportMessageError</p>
+}

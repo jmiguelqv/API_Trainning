@@ -1,0 +1,13 @@
+﻿
+@{
+    ViewBag.Title = "Pokemon";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h2>Pokemon</h2>
+
+@using (Html.BeginForm("PokemonList", "Home", FormMethod.Post))
+{
+
+    <button type="submit">Cargar Pokemones</button>
+}

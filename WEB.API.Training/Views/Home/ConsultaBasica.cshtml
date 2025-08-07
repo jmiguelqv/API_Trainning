@@ -1,0 +1,53 @@
+﻿
+@using Hyland.Unity
+@{
+    ViewBag.Title = "Consulta Básica de Documentos";
+    var resultados = ViewBag.Resultados as DocumentList;
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container">
+    <h2>Consulta Básica de Documentos</h2>
+
+    @using (Html.BeginForm("ConsultaBasica", "Home", FormMethod.Post))
+    {
+        <div>
+            <label for="docTypeName">Tipo de documento</label>
+            <input type="text" name="docTypeName" required placeholder="Ej: HR - I-9 Form" />
+        </div>
+
+        <div>
+            <label for="id">ID </label>
+            <input type="text" name="id" required placeholder="Ej: 2673" />
+        </div>
+
+        <button type="submit">Consultar</button>
+    }
+
+    @if (resultados != null && resultados.Count > 0)
+    {
+        <hr />
+        <h3>Documentos encontrados</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>Nombre</th>
+                    <th>Fecha</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var doc in resultados)
+                {
+                    <tr>
+                        <td>@doc.Name</td>
+                        <td>@doc.DocumentDate.ToShortDateString()</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    }
+    else if (ViewBag.Resultados != null)
+    {
+        <p>No se encontraron documentos.</p>
+    }
+</div>

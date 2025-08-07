@@ -1,0 +1,29 @@
+﻿
+@{
+    ViewBag.Title = "ConsultaAvanzada";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h2>ConsultaAvanzada</h2>
+
+@using (Html.BeginForm("ConsultAvanzada", "Home", FormMethod.Post))
+{
+
+    <button type="submit">Consultar</button>
+}
+
+
+@using (Html.BeginForm("ConsultAvanzadaMK", "Home", FormMethod.Post))
+{
+
+    <button type="submit">Consultar MKI</button>
+}
+
+@if (ViewBag.ExportMessage != null)
+{
+    <p style="color: green">@ViewBag.ExportMessage</p>
+}
+else if (ViewBag.ExportMessageError != null)
+{
+    <p style="color: red">@ViewBag.ExportMessageError</p>
+}

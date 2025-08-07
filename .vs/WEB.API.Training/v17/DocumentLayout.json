@@ -1,0 +1,117 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\source\\repos\\WEB.API.Training\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FB0E504D-C251-4353-BEC8-F89908B56DF7}|API\\API.csproj|c:\\users\\admin\\source\\repos\\web.api.training\\api\\updatekeywords.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB0E504D-C251-4353-BEC8-F89908B56DF7}|API\\API.csproj|solutionrelative:api\\updatekeywords.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5ED62EAC-85A7-446C-8F08-5AFD79D5DF4A}|WEB.API.Training\\WEB.API.Training.csproj|C:\\Users\\Admin\\source\\repos\\WEB.API.Training\\web.api.training\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5ED62EAC-85A7-446C-8F08-5AFD79D5DF4A}|WEB.API.Training\\WEB.API.Training.csproj|solutionrelative:web.api.training\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB0E504D-C251-4353-BEC8-F89908B56DF7}|API\\API.csproj|C:\\Users\\Admin\\source\\repos\\WEB.API.Training\\api\\getaccountdocuments.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB0E504D-C251-4353-BEC8-F89908B56DF7}|API\\API.csproj|solutionrelative:api\\getaccountdocuments.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5ED62EAC-85A7-446C-8F08-5AFD79D5DF4A}|WEB.API.Training\\WEB.API.Training.csproj|C:\\Users\\Admin\\source\\repos\\WEB.API.Training\\web.api.training\\models\\wv_pokemon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5ED62EAC-85A7-446C-8F08-5AFD79D5DF4A}|WEB.API.Training\\WEB.API.Training.csproj|solutionrelative:web.api.training\\models\\wv_pokemon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5ED62EAC-85A7-446C-8F08-5AFD79D5DF4A}|WEB.API.Training\\WEB.API.Training.csproj|C:\\Users\\Admin\\source\\repos\\WEB.API.Training\\web.api.training\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5ED62EAC-85A7-446C-8F08-5AFD79D5DF4A}|WEB.API.Training\\WEB.API.Training.csproj|solutionrelative:web.api.training\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5ED62EAC-85A7-446C-8F08-5AFD79D5DF4A}|WEB.API.Training\\WEB.API.Training.csproj|C:\\Users\\Admin\\source\\repos\\WEB.API.Training\\web.api.training\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5ED62EAC-85A7-446C-8F08-5AFD79D5DF4A}|WEB.API.Training\\WEB.API.Training.csproj|solutionrelative:web.api.training\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UpdateKeywords.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\WEB.API.Training\\API\\UpdateKeywords.cs",
+              "RelativeDocumentMoniker": "API\\UpdateKeywords.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\WEB.API.Training\\API\\UpdateKeywords.cs",
+              "RelativeToolTip": "API\\UpdateKeywords.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABEAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T19:39:12.918Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GetAccountDocuments.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\WEB.API.Training\\API\\GetAccountDocuments.cs",
+              "RelativeDocumentMoniker": "API\\GetAccountDocuments.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\WEB.API.Training\\API\\GetAccountDocuments.cs",
+              "RelativeToolTip": "API\\GetAccountDocuments.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T20:58:44.438Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WV_Pokemon.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\WEB.API.Training\\WEB.API.Training\\Models\\WV_Pokemon.cs",
+              "RelativeDocumentMoniker": "WEB.API.Training\\Models\\WV_Pokemon.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\WEB.API.Training\\WEB.API.Training\\Models\\WV_Pokemon.cs",
+              "RelativeToolTip": "WEB.API.Training\\Models\\WV_Pokemon.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAYwAsAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T20:58:28.28Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LoginController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\WEB.API.Training\\WEB.API.Training\\Controllers\\LoginController.cs",
+              "RelativeDocumentMoniker": "WEB.API.Training\\Controllers\\LoginController.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\WEB.API.Training\\WEB.API.Training\\Controllers\\LoginController.cs",
+              "RelativeToolTip": "WEB.API.Training\\Controllers\\LoginController.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAgwDkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T20:43:00.715Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\WEB.API.Training\\WEB.API.Training\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "WEB.API.Training\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\WEB.API.Training\\WEB.API.Training\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "WEB.API.Training\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAAB8AAABfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-29T03:14:06.409Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\WEB.API.Training\\WEB.API.Training\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "WEB.API.Training\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\WEB.API.Training\\WEB.API.Training\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "WEB.API.Training\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAEABAAAAAAAAAAAwwEYBAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-26T20:22:01.324Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

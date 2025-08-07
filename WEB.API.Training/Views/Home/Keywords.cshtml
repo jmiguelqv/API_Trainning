@@ -1,0 +1,26 @@
+﻿@model WEB.API.Training.Models.KeywordCheckResult
+
+@{
+    ViewBag.Title = "Consulta de Keywords";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container">
+    <h2>Consulta de Keywords</h2>
+
+    @using (Html.BeginForm("Keywords", "Home", FormMethod.Post))
+    {
+        <label for="inputId">Ingrese el ID (long/int):</label>
+        <input type="number" name="id" required />
+        <button type="submit">Consultar</button>
+    }
+
+    @if (Model != null)
+    {
+        <hr />
+        <h3>Resultado</h3>
+        <p><strong>ID consultado:</strong> @Model.InputId</p>
+        <p><strong>El monto es superior a los $10 000:</strong> @(Model.Exists ? "Sí" : "No")</p>
+        <p><strong>Keywords pendientes de actualizar:</strong> @Model.MatchCount</p>
+    }
+</div>

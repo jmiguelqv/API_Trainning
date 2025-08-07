@@ -1,0 +1,63 @@
+﻿@using Hyland.Unity
+@{
+    string userName = "";
+
+    if (Session["OnBaseApp"] is Application app)
+    {
+        userName = app.CurrentUser?.Name;
+    }
+}
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>@ViewBag.Title - Gestor Documental</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="~/Content/site.css" rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" />
+</head>
+<body>
+    <div class="main-layout">
+        <!-- 🧭 Sidenav -->
+        <div class="sidenav">
+            <h3>Gestor</h3>
+            <ul>
+                <li><a href="@Url.Action("Archivos", "Home")"><i class="fas fa-folder"></i> Archivos</a></li>
+                <li><a href="@Url.Action("Listar", "Home")"><i class="fas fa-search"></i> Consulta datos</a></li>
+                <li><a href="@Url.Action("Keywords", "Home")"><i class="fas fa-tags"></i> Keywords</a></li>
+                <li><a href="@Url.Action("ConsultaBasica", "Home")"><i class="fas fa-tags"></i> Consulta Basica</a></li>
+                <li><a href="@Url.Action("ActualizarKeywords", "Home")"><i class="fas fa-tags"></i> Actualizar Keywords</a></li>
+                <li><a href="@Url.Action("ExportarDocumentos", "Home")"><i class="fas fa-tags"></i> Exportar Documento</a></li>
+                <li><a href="@Url.Action("ConsultaAvanzada", "Home")"><i class="fas fa-tags"></i> Consulta Avanzada</a></li>
+                <li><a href="@Url.Action("Pokemon", "Home")"><i class="fas fa-tags"></i>Pokemon</a></li>
+            </ul>
+        </div>
+
+        
+
+        <!-- 📄 Área principal -->
+        <div class="main-content">
+            <!-- ✅ Navbar superior -->
+            <div class="topbar">
+                @if (!string.IsNullOrEmpty(userName))
+                {
+                    <span class="user-info">
+                        <i class="fas fa-user-circle"></i> @userName
+                    </span>
+                    <a href="@Url.Action("Logout", "Login")" class="logout-link" title="Cerrar sesión">
+                        <i class="fas fa-sign-out-alt"></i>
+                    </a>
+                }
+            </div>
+
+            @RenderBody()
+
+            <footer style="text-align:center; margin-top: 40px; color: #aaa;">
+                <p>&copy; @DateTime.Now.Year - Gestor Documental</p>
+            </footer>
+        </div>
+    </div>
+
+    @RenderSection("scripts", required: false)
+</body>
+</html>
